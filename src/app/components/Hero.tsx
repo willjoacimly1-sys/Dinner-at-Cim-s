@@ -9,7 +9,7 @@ export function Hero() {
           backgroundImage: `url(${heroImage})`
         }}
       >
-        <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(102, 0, 51, 0.7), rgba(102, 0, 51, 0.5), rgba(0, 0, 0, 0.7))' }}></div>
+        <div className="absolute inset-0" style={{ background: 'linear-gradient(to bottom, rgba(102, 0, 51, 0.55), rgba(102, 0, 51, 0.38), rgba(0, 0, 0, 0.55))' }}></div>
       </div>
       <div className="relative z-10 text-center text-amber-50 px-4">
         <div className="mb-6">
